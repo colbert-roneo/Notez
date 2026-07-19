@@ -1,0 +1,20 @@
+{
+  "name": "Kerala PSC Prep — Study App",
+  "short_name": "PSC Prep",
+  "description": "Study every subject in the Kerala PSC Degree Level / Company Board syllabus — notes, key facts and practice MCQs, organised by subject and chapter.",
+  "start_url": "./index.html",
+  "id": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "portrait-primary",
+  "background_color": "#0F1216",
+  "theme_color": "#0F1216",
+  "lang": "en",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
